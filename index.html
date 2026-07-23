@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="typing-card">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Precision Practice</p>
+            <h1>Typing Speed Test</h1>
+          </div>
+          <button id="restartBtn" class="restart-btn" type="button">Restart</button>
+        </div>
+
+        <div class="control-grid">
+          <div class="control-item">
+            <label for="timerInput">Custom Timer (minutes)</label>
+            <input id="timerInput" class="timer-input" type="number" min="1" max="60" value="1" />
+          </div>
+        </div>
+
+        <div class="stats-grid" aria-label="Typing statistics">
+          <article class="stat-card">
+            <p>WPM</p>
+            <strong id="wpm">0</strong>
+          </article>
+          <article class="stat-card">
+            <p>CPM</p>
+            <strong id="cpm">0</strong>
+          </article>
+          <article class="stat-card">
+            <p>Accuracy</p>
+            <strong id="accuracy">100%</strong>
+          </article>
+          <article class="stat-card">
+            <p>Mistakes</p>
+            <strong id="mistakes">0</strong>
+          </article>
+          <article class="stat-card time-card">
+            <p>Time Remaining</p>
+            <strong id="timeRemaining">60s</strong>
+          </article>
+        </div>
+
+        <div class="paragraph-wrapper">
+          <div id="paragraphDisplay" class="paragraph-display" aria-live="polite"></div>
+        </div>
+
+        <label class="input-label" for="typingInput">Type the text below</label>
+        <textarea
+          id="typingInput"
+          class="typing-input"
+          placeholder="Click here and start typing..."
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+        ></textarea>
+      </section>
+    </main>
+
+    <script src="paragraphs.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
